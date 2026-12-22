@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PG Interactive</title>
+<meta name="description" content="PG Interactive mobil oyunları: Drone Fishing.">
+<meta name="theme-color" content="#145C99">
+<link rel="icon" type="image/png" href="/dronefishing/ikon.png">
+<style>
+@font-face{font-family:"Lilita One";src:url(/assets/lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Lilita One";src:url(/assets/lilita-one-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#eaf6fd;color:#1B1F3B;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.15;margin:0}
+header{background:#145C99;color:#fff;padding:48px 20px 44px}
+.ic{width:100%;max-width:880px;margin:0 auto}
+h1{font-size:clamp(36px,8vw,56px)}
+header p{margin:8px 0 0;font-size:18px}
+main{flex:1;padding:36px 20px 56px}
+h2{font-size:28px;color:#145C99;margin-bottom:18px}
+.oyunlar{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.oyun{display:flex;gap:24px;align-items:center;background:#fff;border-radius:18px;padding:24px}
+.oyun img{width:148px;height:148px;border-radius:30px;flex:none}
+.oyun h3{font-size:30px}
+.oyun p{margin:8px 0 18px;max-width:52ch}
+.linkler{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+a{color:#145C99}
+.dugme{background:#FF9F1C;color:#1B1F3B;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:12px}
+.dugme:hover{background:#FFB346}
+a:focus-visible{outline:3px solid #1B1F3B;outline-offset:3px}
+footer{padding:20px;text-align:center;font-size:15px;border-top:1px solid #cfe5f4}
+@media(max-width:560px){.oyun{flex-direction:column;align-items:flex-start;gap:16px}.oyun img{width:112px;height:112px;border-radius:24px}}
+</style>
+</head>
+<body>
+<header><div class="ic">
+<h1>PG Interactive</h1>
+<p>Mobil oyunlar</p>
+</div></header>
+<main><div class="ic">
+<h2>Oyunlar</h2>
+<ul class="oyunlar">
+<!-- Yeni oyun eklemek için bu <li> bloğunu kopyalayın. -->
+<li class="oyun">
+<img src="/dronefishing/ikon.png" width="148" height="148" alt="Drone Fishing simgesi">
+<div>
+<h3>Drone Fishing</h3>
+<p>Dronunu denize gönder, balık yakala, iskelede sat ve yeni bölgeleri keşfet!</p>
+<div class="linkler">
+<a class="dugme" href="https://play.google.com/store/apps/details?id=com.pggames.dronefishing">Google Play'de aç</a>
+<a href="/dronefishing/gizlilik.html">Gizlilik politikası</a>
+</div>
+</div>
+</li>
+</ul>
+</div></main>
+<footer>PG Interactive</footer>
+</body>
+</html>
