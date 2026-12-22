@@ -1,0 +1,102 @@
+/* PG Interactive sitesi. Oyun eklemek için index.html'deki <li class="oyun"> bloğunu kopyala. */
+@font-face{font-family:"Baloo 2";src:url(/assets/font/baloo2-extrabold.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Nunito;src:url(/assets/font/nunito-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+100-130,U+132-24F}
+@font-face{font-family:Nunito;src:url(/assets/font/nunito-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0-FF,U+131,U+2000-206F}
+:root{color-scheme:light;--ink:#1B1F3B;--sky:#A8E2FF;--sea:#145C99;--deep:#0B2A55;--sun:#FF9F1C;--gold:#FFD23F}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,68px)}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:26px}
+p{margin:12px 0 0;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.ic{max-width:1200px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+.bant{padding:clamp(52px,7vw,96px) 0}
+.dugme{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:16px;background:var(--sun);color:var(--ink);font:800 20px/1.1 "Baloo 2",sans-serif;text-decoration:none}
+.dugme:hover{background:#FFB346}
+.dugme.ikinci{background:#fff}
+.dugme.ikinci:hover{background:#eaf6fd}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* üst menü */
+.ust{position:sticky;top:0;z-index:10;background:#fff}
+.ust .ic{display:flex;align-items:center;gap:22px;min-height:64px}
+.marka{display:flex;align-items:center;gap:10px;margin-right:auto;font:800 22px/1 "Baloo 2",sans-serif;text-decoration:none;white-space:nowrap}
+.marka img{width:40px;height:40px}
+.ust nav{display:flex;gap:22px}
+.ust nav a,.dil{padding:12px 0;font-weight:700;font-size:16px;text-decoration:none}
+.ust nav a:hover,.dil:hover{text-decoration:underline}
+@media(max-width:760px){.ust .ic{flex-wrap:wrap;gap:0 18px;padding-top:6px}.ust nav{order:3;width:100%;justify-content:space-between;gap:10px}.ust nav a{padding:8px 0 12px;font-size:15px}}
+
+/* açılış: gökyüzü, dron, dalga */
+.acilis{position:relative;overflow:hidden;background:linear-gradient(#4FB3F2,#A8E2FF 62%);padding:clamp(36px,6vw,84px) 0 clamp(150px,19vw,250px)}
+.acilis .ic{position:relative;z-index:2}
+.acilis h1,.acilis p{max-width:590px}
+.acilis p{font-size:20px;font-weight:600}
+.sahne{position:absolute;z-index:1;right:max(3vw,calc(50% - 600px));top:clamp(20px,5vw,60px);width:clamp(300px,38vw,500px)}
+.sahne .dron{width:100%;animation:sal 4s ease-in-out infinite alternate}
+@keyframes sal{to{transform:translateY(12px)}}
+.dalga{position:absolute;z-index:2;left:0;right:0;bottom:-1px;height:clamp(90px,12vw,150px);background:url(/assets/img/dalga.webp) 0 0/auto 100% repeat-x}
+@media(max-width:860px){.sahne{position:relative;right:auto;top:auto;width:min(330px,76vw);margin:22px auto -40px}.acilis{padding-bottom:130px}}
+
+/* oyunlar */
+.oyunlar{background:var(--sea);color:#fff}
+.raf{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.oyun{grid-column:span 2;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--k,#fff);color:var(--y,var(--ink))}
+.oyun.genis{grid-column:span 3}
+.oyun>a{display:block;overflow:hidden}
+.oyun img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .3s}
+.oyun>a:hover img{transform:scale(1.03)}
+.oyun .yazi{flex:1;display:flex;flex-direction:column;padding:20px 22px 24px}
+.oyun p{margin-top:6px;font-weight:600}
+.oyun .dugme{background:var(--d,var(--sun));color:var(--dy,var(--ink))}
+.oyun .not{font-size:15px;opacity:.85}
+.oyun .dugmeler{margin-top:auto;padding-top:18px;align-items:center;gap:10px 18px}
+.oyun .dugmeler a:not(.dugme){padding:8px 0;font-weight:700}
+@media(max-width:960px){.oyun,.oyun.genis{grid-column:span 3}.oyun:last-child{grid-column:span 6}}
+@media(max-width:640px){.raf .oyun,.raf .oyun.genis{grid-column:span 6}}
+
+/* Son Fener */
+.fener{position:relative;color:#fff;background:#1b1430 url(/assets/img/son-fener.webp) 72% 50%/cover no-repeat;padding:clamp(70px,11vw,170px) 0}
+.fener::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#140d26f2 0,#140d26cc 42%,#140d2600 74%)}
+.fener .ic{position:relative}
+.fener h1,.fener h2,.fener p{max-width:520px}
+.fener p{font-size:18px}
+@media(max-width:760px){.fener{padding:0 0 52px;background-size:auto 340px;background-position:72% 0;background-color:#140d26}.fener::before{background:linear-gradient(#140d2600 170px,#140d26 338px)}.fener .ic{padding-top:300px}}
+
+/* üzerinde çalıştıklarımız */
+.calisma{position:relative;background:linear-gradient(#145C99,#0B2A55);color:#fff;padding-bottom:clamp(150px,17vw,250px)}
+.calisma::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(90px,12vw,170px);background:url(/assets/img/resif-dibi.webp) 0 100%/auto 100% repeat-x}
+.iki{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:26px}
+.liste{margin:16px 0 0;padding-left:1.2em}
+.liste li{margin-top:9px}
+.liste li::marker{color:var(--gold)}
+.resif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;align-items:center;justify-items:center;margin:0}
+.resif img{width:100%;max-width:230px}
+.resif .orta{grid-column:span 2;max-width:320px}
+@media(max-width:760px){.iki{grid-template-columns:minmax(0,1fr)}}
+
+/* videolar */
+.videolar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:30px auto 0;max-width:940px}
+.videolar figure{margin:0}
+.videolar video{width:100%;aspect-ratio:9/16;border-radius:22px;background:var(--deep)}
+.videolar figcaption{margin-top:10px;font-weight:700}
+@media(max-width:640px){.videolar{grid-template-columns:repeat(3,72vw);max-width:none;margin-right:-20px;padding-right:20px;overflow-x:auto;scroll-snap-type:x proximity}.videolar figure{scroll-snap-align:start}}
+
+/* alt */
+.alt{background:var(--ink);color:#fff;padding:32px 0 40px}
+.alt .ic{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
+.alt a{padding:10px 0;font-weight:700}
+
+/* metin sayfaları */
+.metin{max-width:760px}
+.metin h2{font-size:30px;margin-top:44px}
+.metin h2:first-child{margin-top:0}
+.adimlar{margin:16px 0 0;padding-left:1.4em}
+.adimlar li{margin-top:10px;padding-left:4px}
+.adimlar li::marker{font:800 20px "Baloo 2",sans-serif;color:var(--sea)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
