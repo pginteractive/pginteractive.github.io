@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drone Fishing mini game</title>
+<meta name="description" content="Drone Fishing mini game: how many fish can you catch in 60 seconds? Play in your browser.">
+<meta name="theme-color" content="#0B2A55">
+<link rel="icon" type="image/png" href="/dronefishing/ikon.png">
+<link rel="alternate" hreflang="tr" href="/oyunlar/drone-fishing/">
+<link rel="stylesheet" href="/assets/oyun.css">
+</head>
+<body>
+<nav><a href="/en/">‹ PG Interactive</a><span><button id="ses" type="button" aria-pressed="true">Sound on</button><a href="/oyunlar/drone-fishing/" lang="tr">Türkçe</a></span></nav>
+<main id="oyun">
+<canvas id="sahne" tabindex="0" aria-label="Drone Fishing mini game. Move the hook with the arrow keys or by dragging."></canvas>
+<section class="kart" id="basla-kart">
+<h1>Drone Fishing</h1>
+<p>You have 60 seconds. Steer the hook to the fish and stay away from the shark. The best fish swim deep.</p>
+<button id="basla" type="button" disabled>Start</button>
+<p class="kucuk">Drag with your finger on a phone. Use the mouse or arrow keys on a computer.</p>
+</section>
+<section class="kart" id="son-kart" hidden>
+<h2>Time's up!</h2>
+<p id="puan"></p>
+<p id="ozet"></p>
+<button id="tekrar" type="button">Play again</button>
+<a href="https://play.google.com/store/apps/details?id=com.pggames.dronefishing">Get the full game on Google Play</a>
+</section>
+</main>
+<noscript><p style="padding:20px">This game needs JavaScript.</p></noscript>
+<script src="/assets/oyun.js"></script>
+</body>
+</html>

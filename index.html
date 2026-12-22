@@ -2,59 +2,94 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PG Interactive</title>
-<meta name="description" content="PG Interactive mobil oyunları: Drone Fishing.">
-<meta name="theme-color" content="#145C99">
-<link rel="icon" type="image/png" href="/dronefishing/ikon.png">
-<style>
-@font-face{font-family:"Lilita One";src:url(/assets/lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Lilita One";src:url(/assets/lilita-one-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#eaf6fd;color:#1B1F3B;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-h1,h2,h3{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.15;margin:0}
-header{background:#145C99;color:#fff;padding:48px 20px 44px}
-.ic{width:100%;max-width:880px;margin:0 auto}
-h1{font-size:clamp(36px,8vw,56px)}
-header p{margin:8px 0 0;font-size:18px}
-main{flex:1;padding:36px 20px 56px}
-h2{font-size:28px;color:#145C99;margin-bottom:18px}
-.oyunlar{list-style:none;margin:0;padding:0;display:grid;gap:20px}
-.oyun{display:flex;gap:24px;align-items:center;background:#fff;border-radius:18px;padding:24px}
-.oyun img{width:148px;height:148px;border-radius:30px;flex:none}
-.oyun h3{font-size:30px}
-.oyun p{margin:8px 0 18px;max-width:52ch}
-.linkler{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
-a{color:#145C99}
-.dugme{background:#FF9F1C;color:#1B1F3B;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:12px}
-.dugme:hover{background:#FFB346}
-a:focus-visible{outline:3px solid #1B1F3B;outline-offset:3px}
-footer{padding:20px;text-align:center;font-size:15px;border-top:1px solid #cfe5f4}
-@media(max-width:560px){.oyun{flex-direction:column;align-items:flex-start;gap:16px}.oyun img{width:112px;height:112px;border-radius:24px}}
-</style>
+<meta name="description" content="PG Interactive oyunları: beş oyunu tarayıcıda hemen oyna, Drone Fishing'i Google Play'den indir, Son Fener test ekibine katıl.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="PG Interactive">
+<meta property="og:description" content="PG Interactive oyunları: beş oyunu tarayıcıda hemen oyna, Drone Fishing'i Google Play'den indir, Son Fener test ekibine katıl.">
+<meta property="og:image" content="https://pginteractive.github.io/assets/img/logo.png">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/logo.png">
+<link rel="alternate" hreflang="en" href="https://pginteractive.github.io/en/">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<header><div class="ic">
-<h1>PG Interactive</h1>
-<p>Mobil oyunlar</p>
+<header class="ust"><div class="ic">
+<a class="marka" href="/"><img src="/assets/img/logo.webp" width="40" height="40" alt="">PG Interactive</a>
+<nav><a href="/#oyunlar">Oyunlar</a><a href="/#calisma">Yapım aşamasında</a><a href="/#videolar">Videolar</a><a href="/tester/">Tester ol</a></nav>
+<a class="dil" href="/en/" lang="en">English</a>
 </div></header>
-<main><div class="ic">
+<main>
+<section class="acilis"><div class="ic">
+<h1>Oyunlarımızı tarayıcıda hemen oyna</h1>
+<p>PG Interactive küçük bir oyun stüdyosu. Beş oyunumuz burada, kurulum ve üyelik istemeden açılıyor. Drone Fishing Google Play'de.</p>
+<div class="dugmeler"><a class="dugme" href="#oyunlar">Oyunlara bak</a><a class="dugme ikinci" href="https://play.google.com/store/apps/details?id=com.pggames.dronefishing">Drone Fishing'i indir</a></div>
+</div>
+<div class="sahne" aria-hidden="true"><img class="dron" src="/assets/img/dron.webp" width="900" height="442" alt=""></div>
+<div class="dalga"></div></section>
+
+<section class="bant oyunlar" id="oyunlar"><div class="ic">
 <h2>Oyunlar</h2>
-<ul class="oyunlar">
-<!-- Yeni oyun eklemek için bu <li> bloğunu kopyalayın. -->
-<li class="oyun">
-<img src="/dronefishing/ikon.png" width="148" height="148" alt="Drone Fishing simgesi">
-<div>
-<h3>Drone Fishing</h3>
-<p>Dronunu denize gönder, balık yakala, iskelede sat ve yeni bölgeleri keşfet!</p>
-<div class="linkler">
-<a class="dugme" href="https://play.google.com/store/apps/details?id=com.pggames.dronefishing">Google Play'de aç</a>
-<a href="/dronefishing/gizlilik.html">Gizlilik politikası</a>
-</div>
-</div>
+
+<ul class="raf">
+<li class="oyun genis" style="--k:#FFF4E0;--y:#1B1F3B">
+<a href="/oyunlar/drone-fishing/" tabindex="-1" aria-hidden="true"><img src="/assets/kapak/drone-fishing.webp" width="960" height="600" alt="" loading="lazy"></a>
+<div class="yazi"><h3>Drone Fishing</h3><p>Dronunu denize gönder, balığı yakala, köpekbalığına kaptırma. Buradaki 60 saniyelik mini oyun, tam sürüm Google Play'de.</p>
+<div class="dugmeler"><a class="dugme" href="/oyunlar/drone-fishing/" aria-label="Oyna: Drone Fishing">Oyna</a><a href="https://play.google.com/store/apps/details?id=com.pggames.dronefishing">Google Play</a></div></div>
 </li>
+<li class="oyun genis" style="--k:#ffd326;--d:#d92f24;--dy:#fff;--y:#1B1F3B">
+<a href="/oyunlar/masrafsiz-ev/" tabindex="-1" aria-hidden="true"><img src="/assets/kapak/masrafsiz-ev.webp" width="960" height="600" alt="" loading="lazy"></a>
+<div class="yazi"><h3>Masrafsız Ev</h3><p>Kusurlu evi ucuza al, kusurlarını ört, pahalıya sat. Yakalanma. 3B emlak komedisi.</p>
+<div class="dugmeler"><a class="dugme" href="/oyunlar/masrafsiz-ev/" aria-label="Oyna: Masrafsız Ev">Oyna</a></div></div>
+</li>
+<li class="oyun" style="--k:#3b2d20;--y:#fff8e8">
+<a href="/oyunlar/sayi-madencisi/" tabindex="-1" aria-hidden="true"><img src="/assets/kapak/sayi-madencisi.webp" width="960" height="600" alt="" loading="lazy"></a>
+<div class="yazi"><h3>Sayı Madencisi</h3><p>Bloklu dünyada sayı kaz, topla, tüccarla takas et. Toplama işlemini oynayarak çalıştırır.</p>
+<div class="dugmeler"><a class="dugme" href="/oyunlar/sayi-madencisi/" aria-label="Oyna: Sayı Madencisi">Oyna</a></div></div>
+</li>
+<li class="oyun" style="--k:#14181e;--y:#fff">
+<a href="/oyunlar/time-reflex/" tabindex="-1" aria-hidden="true"><img src="/assets/kapak/time-reflex.webp" width="960" height="600" alt="" loading="lazy"></a>
+<div class="yazi"><h3>Time Reflex</h3><p>13 modda refleks antrenmanı. Sinyali bekle, erken basma, kendi rekorunu kır.</p>
+<div class="dugmeler"><a class="dugme" href="/oyunlar/time-reflex/" aria-label="Oyna: Time Reflex">Oyna</a></div></div>
+</li>
+<li class="oyun" style="--k:#24301a;--y:#eef0e6">
+<a href="/oyunlar/issiz-bolge/" tabindex="-1" aria-hidden="true"><img src="/assets/kapak/issiz-bolge.webp" width="960" height="600" alt="" loading="lazy"></a>
+<div class="yazi"><h3>Issız Bölge 3D</h3><p>Ormanda uyan, ağaç kes, evleri ara, geceyi atlat. Deneme sürümü.</p><p class="not">Zombiler ve karanlık sahneler içerir.</p>
+<div class="dugmeler"><a class="dugme" href="/oyunlar/issiz-bolge/" aria-label="Oyna: Issız Bölge 3D">Oyna</a></div></div>
+</li>
+</ul></div></section>
+
+<section class="fener" id="son-fener"><div class="ic">
+<h2>Yarım Harita: Son Fener</h2>
+<p>Haritacı çırağı Ada, söndürülen güneşi geri getirmek için beş büyük feneri yakmaya çalışıyor. Hikâye odaklı, bölümlü bir macera oyunu.</p>
+<p>Oyun henüz yayında değil. Android'de ilk oynayacak test ekibini kuruyoruz.</p>
+<div class="dugmeler"><a class="dugme" href="/tester/">Test ekibine katıl</a></div>
+</div></section>
+
+<section class="bant calisma" id="calisma"><div class="ic">
+<h2>Üzerinde çalıştıklarımız</h2>
+<div class="iki"><div>
+<h3>Drone Fishing'in sıradaki güncellemesi</h3>
+<ul class="liste">
+<li>Yeni bölge: Mercan Resifi, yanında Resif Dronu</li>
+<li>12 yeni balık. Dördü yalnız resifte yaşıyor: Palyaço, Cerrah, Papağan ve Aslan Balığı</li>
+<li>Müzik ve ses efektleri</li>
+<li>Türkçe ve İngilizce dil seçeneği olan ayarlar sayfası</li>
+<li>Yenilenen iskele ekranı ve market</li>
 </ul>
-</div></main>
-<footer>PG Interactive</footer>
+<p>Yapım sürüyor, içerik çıkana kadar değişebilir.</p>
+</div>
+<div class="resif"><img class="orta" src="/assets/img/resif-dronu.webp" width="560" height="313" alt="Resif Dronu" loading="lazy"><img src="/assets/img/palyaco.webp" width="480" height="301" alt="Palyaço Balığı" loading="lazy"><img src="/assets/img/cerrah.webp" width="480" height="228" alt="Cerrah Balığı" loading="lazy"><img src="/assets/img/papagan.webp" width="480" height="282" alt="Papağan Balığı" loading="lazy"><img src="/assets/img/aslan.webp" width="480" height="351" alt="Aslan Balığı" loading="lazy"></div></div></div></section>
+
+<section class="bant" id="videolar"><div class="ic">
+<h2>Drone Fishing'den kısa videolar</h2>
+<div class="videolar">
+<figure><video controls playsinline preload="none" poster="/assets/video/kil-payi.webp" src="/assets/video/kil-payi.mp4" aria-label="Köpekbalığına kıl payı"></video><figcaption>Köpekbalığına kıl payı</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="/assets/video/kopekbaligi.webp" src="/assets/video/kopekbaligi.mp4" aria-label="Köpekbalığı balığımı çaldı"></video><figcaption>Köpekbalığı balığımı çaldı</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="/assets/video/80-metre.webp" src="/assets/video/80-metre.mp4" aria-label="80 metre derine iniş"></video><figcaption>80 metre derine iniş</figcaption></figure>
+</div></div></section>
+</main>
+<footer class="alt"><div class="ic"><span class="marka"><img src="/assets/img/logo.webp" width="40" height="40" alt="">PG Interactive</span><a href="/dronefishing/gizlilik.html">Drone Fishing gizlilik politikası</a><a href="/tester/#gizlilik">Tester ve site gizliliği</a></div></footer>
 </body>
 </html>
