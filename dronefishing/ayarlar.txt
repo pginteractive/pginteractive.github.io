@@ -1,0 +1,138 @@
+# DRONE FISHING AYARLARI
+#
+# Yalnız = işaretinden sonraki sayıyı değiştir. # işaretinden sonrası açıklamadır, oyun okumaz.
+# Köşeli parantez izin verilen en küçük ve en büyük değerdir. Dışına çıkan ya da bozuk
+# satırda oyun kendi değerini kullanır, diğer satırlar çalışmaya devam eder.
+# Bir satırı normale döndürmek için parantezden önceki "normal" değerini yaz.
+# Oyuncular değişikliği birkaç dakika sonra, oyunu bir sonraki açışlarında alır.
+
+# ---- DOSYA NUMARASI ----
+ayar_no = 1                         # her değişiklikte 1 artır; oyunda Ayarlar penceresinin altında görünür
+
+# ---- KANCA VE SARMA (1 = oyunun normal hızı, 1.2 = %20 fazla) ----
+balikla_sarma_hizi = 1              # normal 1  [0.3 - 3]  balık takılıyken sarma hızı
+bos_sarma_hizi = 1                  # normal 1  [0.3 - 3]  boş kancanın yukarı toplanma hızı
+kanca_inis_hizi = 1                 # normal 1  [0.3 - 3]  kancanın suya iniş hızı
+cek_suresi = 1                      # normal 1  [0.5 - 3]  balık takılınca ÇEK'e basmak için tanınan süre
+misina_gerilme_hizi = 1             # normal 1  [0.2 - 3]  küçülürse misina daha zor kopar, oyun kolaylaşır
+balik_dinlenme_suresi = 1           # normal 1  [0.3 - 3]  balığın iki çekişi arasındaki sakin süre
+
+# ---- BALIK SAYISI (1 = normal, 1.5 = yarı fazlası) ----
+balik_sayisi = 1                    # normal 1  [0.3 - 2]  bütün bölgelerde denizdeki balık sayısı
+balik_sayisi_liman = 1              # normal 1  [0.3 - 2]  yalnız Liman
+balik_sayisi_kayalik = 1            # normal 1  [0.3 - 2]  yalnız Kayalık Koy
+balik_sayisi_acik_deniz = 1         # normal 1  [0.3 - 2]  yalnız Açık Deniz
+balik_sayisi_mercan = 1             # normal 1  [0.3 - 2]  yalnız Mercan Resifi
+buyuk_balik_sansi = 1               # normal 1  [0.1 - 5]  büyük balıkların çıkma sıklığı
+nadir_balik_sansi = 1               # normal 1  [0.1 - 5]  nadir balıkların çıkma sıklığı
+efsane_kac_atista_bir = 150         # normal 150  [10 - 5000]  efsane balık ortalama kaç atışta bir belirir
+efsane_garanti_atis = 300           # normal 300  [10 - 10000]  bu kadar atışta çıkmadıysa kesin çıkar
+
+# ---- YENİ OYUNCUYA KOLAYLIK (yalnız Liman, ilk 3 seviye) ----
+kolay_balik_seviye_1 = 1.7          # normal 1.7  [1 - 3]  balık sayısı kaç katı
+kolay_balik_seviye_2 = 1.5          # normal 1.5  [1 - 3]
+kolay_balik_seviye_3 = 1.3          # normal 1.3  [1 - 3]
+kolay_kopek_seviye_1 = 2.5          # normal 2.5  [1 - 10]  köpek balıkları arasındaki süre kaç katı
+kolay_kopek_seviye_2 = 2            # normal 2  [1 - 10]
+kolay_kopek_seviye_3 = 1.5          # normal 1.5  [1 - 10]
+kolay_yonelme_seviye_1 = 0.9        # normal 0.9  [0 - 1]  bekleyen kancaya balık gelme şansı (0.9 = %90)
+kolay_yonelme_seviye_2 = 0.75       # normal 0.75  [0 - 1]
+kolay_yonelme_seviye_3 = 0.6        # normal 0.6  [0 - 1]
+
+# ---- KÖPEK BALIĞI ----
+kopek_araligi = 1                   # normal 1  [0.3 - 10]  iki köpek balığı arasındaki süre; 2 = yarısı kadar sık gelir
+kopek_araligi_liman = 1.3           # normal 1.3  [0.2 - 10]  bölgeye göre; büyüdükçe seyrekleşir
+kopek_araligi_kayalik = 0.8         # normal 0.8  [0.2 - 10]
+kopek_araligi_acik_deniz = 0.5      # normal 0.5  [0.2 - 10]
+kopek_araligi_mercan = 0.7          # normal 0.7  [0.2 - 10]
+kopek_hizi = 1                      # normal 1  [0.3 - 3]  yüzme hızı, 1 = normal
+kopek_uyari_saniye = 1.5            # normal 1.5  [0.5 - 5]  ünlem işareti kaç saniye önce çıkar
+
+# ---- BALIK FİYATLARI (coin; bölge kazancı ve balığın boyu bunun üstüne biner) ----
+balik_coin = 1                      # normal 1  [0.1 - 10]  bütün balıkların fiyatı, 1 = normal
+fiyat_sardalya = 10                 # normal 10  [1 - 100000]  küçük, ilk üç bölge
+fiyat_levrek = 25                   # normal 25  [1 - 100000]  orta, ilk üç bölge
+fiyat_grida = 100                   # normal 100  [1 - 100000]  büyük, ilk üç bölge
+fiyat_akya = 300                    # normal 300  [1 - 100000]  nadir, ilk üç bölge
+fiyat_istavrit = 15                 # normal 15  [1 - 100000]  küçük, Liman
+fiyat_zargana = 20                  # normal 20  [1 - 100000]  küçük, Liman
+fiyat_kefal = 60                    # normal 60  [1 - 100000]  orta, Liman
+fiyat_dil_baligi = 70               # normal 70  [1 - 100000]  orta, Liman
+fiyat_barbun = 25                   # normal 25  [1 - 100000]  küçük, Kayalık Koy
+fiyat_karagoz = 80                  # normal 80  [1 - 100000]  orta, Kayalık Koy
+fiyat_kirlangic = 90                # normal 90  [1 - 100000]  orta, Kayalık Koy
+fiyat_tranca = 170                  # normal 170  [1 - 100000]  büyük, Kayalık Koy
+fiyat_orfoz = 1000                  # normal 1000  [1 - 100000]  EFSANE, Kayalık Koy
+fiyat_ucan_balik = 30               # normal 30  [1 - 100000]  küçük, Açık Deniz
+fiyat_lambuga = 110                 # normal 110  [1 - 100000]  orta, Açık Deniz
+fiyat_barakuda = 180                # normal 180  [1 - 100000]  büyük, Açık Deniz
+fiyat_orkinos = 200                 # normal 200  [1 - 100000]  büyük, Açık Deniz
+fiyat_kilic = 2000                  # normal 2000  [1 - 100000]  EFSANE, Açık Deniz
+fiyat_palyaco = 35                  # normal 35  [1 - 100000]  küçük, Mercan Resifi
+fiyat_cerrah = 120                  # normal 120  [1 - 100000]  orta, Mercan Resifi
+fiyat_papagan = 230                 # normal 230  [1 - 100000]  büyük, Mercan Resifi
+fiyat_aslan = 600                   # normal 600  [1 - 100000]  nadir, Mercan Resifi
+
+# ---- DİĞER KAZANÇLAR ----
+kazanc_liman = 1                    # normal 1  [0.5 - 10]  bölgenin coin, puan ve XP kazancı kaç katı
+kazanc_kayalik = 1.5                # normal 1.5  [0.5 - 10]
+kazanc_acik_deniz = 2.2             # normal 2.2  [0.5 - 10]
+kazanc_mercan = 2.8                 # normal 2.8  [0.5 - 10]
+gorev_coin = 1                      # normal 1  [0.1 - 10]  görev ödülü, 1 = normal; yalnız yeni gelen görevlerde
+kademe_coin = 500                   # normal 500  [0 - 100000]  5 görevde bir gelen ödül = bu sayı + kademe x artış
+kademe_coin_artis = 100             # normal 100  [0 - 10000]
+seviye_coin = 25                    # normal 25  [0 - 10000]  seviye atlayınca seviye x bu kadar coin
+sandik_coin = 1                     # normal 1  [0.1 - 10]  hazine sandığındaki coin, 1 = normal
+reklam_coin = 60                    # normal 60  [1 - 10000]  markette reklam izleyince verilen coin
+ilk_yakalama_kucuk = 100            # normal 100  [0 - 100000]  bir türü ilk kez yakalama ödülü
+ilk_yakalama_orta = 250             # normal 250  [0 - 100000]
+ilk_yakalama_buyuk = 500            # normal 500  [0 - 100000]
+ilk_yakalama_nadir = 1500           # normal 1500  [0 - 100000]
+ilk_yakalama_efsane = 5000          # normal 5000  [0 - 100000]
+gunluk_hediye_1 = 50                # normal 50  [0 - 100000]  günlük hediye, 1. gün
+gunluk_hediye_2 = 100               # normal 100  [0 - 100000]
+gunluk_hediye_3 = 100               # normal 100  [0 - 100000]
+gunluk_hediye_4 = 175               # normal 175  [0 - 100000]
+gunluk_hediye_5 = 150               # normal 150  [0 - 100000]
+gunluk_hediye_6 = 250               # normal 250  [0 - 100000]
+gunluk_hediye_7 = 450               # normal 450  [0 - 100000]  7. gün, sonra başa döner
+
+# ---- MARKET FİYATLARI (coin) ----
+dron_fiyat_kayalik = 1500           # normal 1500  [1 - 1000000]  Kayalık Dronu
+dron_fiyat_acik_deniz = 6000        # normal 6000  [1 - 1000000]  Derin Deniz Dronu
+dron_fiyat_mercan = 15000           # normal 15000  [1 - 1000000]  Resif Dronu
+dron_seviye_kayalik = 7             # normal 7  [1 - 100]  dronu almak için gereken seviye
+dron_seviye_acik_deniz = 10         # normal 10  [1 - 100]
+dron_seviye_mercan = 14             # normal 14  [1 - 100]
+gelistirme_kanca = 150              # normal 150  [10 - 100000]  ilk kademenin fiyatı
+gelistirme_batarya = 500            # normal 500  [10 - 100000]
+gelistirme_misina = 100             # normal 100  [10 - 100000]
+gelistirme_makara = 120             # normal 120  [10 - 100000]
+gelistirme_kargo = 400              # normal 400  [10 - 100000]
+artis_kanca = 1.55                  # normal 1.55  [1 - 4]  her kademe bir öncekinin kaç katı
+artis_batarya = 1.9                 # normal 1.9  [1 - 4]
+artis_misina = 1.45                 # normal 1.45  [1 - 4]
+artis_makara = 1.42                 # normal 1.42  [1 - 4]
+artis_kargo = 1.7                   # normal 1.7  [1 - 4]
+yedek_batarya_liman = 100           # normal 100  [1 - 100000]  yedek batarya, drona göre
+yedek_batarya_kayalik = 450         # normal 450  [1 - 100000]
+yedek_batarya_acik_deniz = 1200     # normal 1200  [1 - 100000]
+yedek_batarya_mercan = 2500         # normal 2500  [1 - 100000]
+takviye_nadir_yem = 650             # normal 650  [1 - 100000]  Nadir Balık Yemi
+takviye_kovucu = 500                # normal 500  [1 - 100000]  Köpek Balığı Kovucu
+takviye_cift_coin = 900             # normal 900  [1 - 100000]  Çift Coin
+takviye_cift_xp = 750               # normal 750  [1 - 100000]  Çift XP
+ustalik_fiyat = 2500                # normal 2500  [100 - 1000000]  ustalığın ilk kademesi
+ustalik_artis = 1.25                # normal 1.25  [1.01 - 4]  her kademe bir öncekinin kaç katı
+
+# ---- SEVİYE ATLAMA ----
+xp_ilk_seviye = 80                  # normal 80  [10 - 10000]  2. seviye için gereken XP; büyürse seviye atlamak yavaşlar
+xp_artis = 1.25                     # normal 1.25  [1.02 - 2]  her seviyede gereken XP kaç katına çıkar (ilk 15 seviye)
+balik_xp = 1                        # normal 1  [0.1 - 10]  balıktan gelen XP, 1 = normal
+
+# ---- SÜRELER (dakika) ----
+batarya_dolum = 1                   # normal 1  [0.1 - 30]  takılı batarya iskelede kaç dakikada 1 atış dolar
+yedek_dolum = 2                     # normal 2  [0.1 - 30]  şarjdaki yedek kaç dakikada 1 atış dolar
+sandik_ilk = 2                      # normal 2  [0.1 - 60]  ilk hazine sandığı
+sandik_en_az = 5                    # normal 5  [0.5 - 120]  sonraki sandıklar en az
+sandik_en_cok = 8                   # normal 8  [0.5 - 120]  sonraki sandıklar en çok
