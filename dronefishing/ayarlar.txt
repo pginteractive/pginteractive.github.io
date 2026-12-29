@@ -10,8 +10,8 @@
 ayar_no = 1                         # her değişiklikte 1 artır; oyunda Ayarlar penceresinin altında görünür
 
 # ---- KANCA VE SARMA (1 = oyunun normal hızı, 1.2 = %20 fazla) ----
-balikla_sarma_hizi = 1              # normal 1  [0.3 - 3]  balık takılıyken sarma hızı
-bos_sarma_hizi = 1                  # normal 1  [0.3 - 3]  boş kancanın yukarı toplanma hızı
+balikla_sarma_hizi = 0.92           # normal 1  [0.3 - 3]  balık takılıyken sarma hızı
+bos_sarma_hizi = 0.8                # normal 1  [0.3 - 3]  boş kancanın yukarı toplanma hızı
 kanca_inis_hizi = 1                 # normal 1  [0.3 - 3]  kancanın suya iniş hızı
 cek_suresi = 1                      # normal 1  [0.5 - 3]  balık takılınca ÇEK'e basmak için tanınan süre
 misina_gerilme_hizi = 1             # normal 1  [0.2 - 3]  küçülürse misina daha zor kopar, oyun kolaylaşır
