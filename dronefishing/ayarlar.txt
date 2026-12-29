@@ -28,6 +28,12 @@ nadir_balik_sansi = 1               # normal 1  [0.1 - 5]  nadir balıkların ç
 efsane_kac_atista_bir = 150         # normal 150  [10 - 5000]  efsane balık ortalama kaç atışta bir belirir
 efsane_garanti_atis = 300           # normal 300  [10 - 10000]  bu kadar atışta çıkmadıysa kesin çıkar
 
+# ---- YEMLİK BALIK (kancaya küçük balık takılınca) ----
+yemlik_gelme_sansi = 0.7            # normal 0.7  [0 - 1]  her denemede yeme balık gelme şansı (0.7 = %70)
+yemlik_deneme_arasi = 3             # normal 3  [0.5 - 60]  balık gelmediyse kaç saniye sonra yeniden denenir
+yemlik_buyuk_payi = 0.65            # normal 0.65  [0 - 1]  gelen balığın büyük olma payı; büyük ve nadirden kalan pay orta balıktır
+yemlik_nadir_payi = 0.08            # normal 0.08  [0 - 1]  gelen balığın nadir olma payı
+
 # ---- YENİ OYUNCUYA KOLAYLIK (yalnız Liman, ilk 6 seviye) ----
 kolay_balik_seviye_1 = 1.7          # normal 1.7  [1 - 3]  balık sayısı kaç katı
 kolay_balik_seviye_2 = 1.5          # normal 1.5  [1 - 3]
