@@ -7,15 +7,42 @@
 # Oyuncular değişikliği birkaç dakika sonra, oyunu bir sonraki açışlarında alır.
 
 # ---- DOSYA NUMARASI ----
-ayar_no = 1                         # her değişiklikte 1 artır; oyunda Ayarlar penceresinin altında görünür
+ayar_no = 2                         # her değişiklikte 1 artır; oyunda Ayarlar penceresinin altında görünür
 
 # ---- KANCA VE SARMA (1 = oyunun normal hızı, 1.2 = %20 fazla) ----
-balikla_sarma_hizi = 0.92           # normal 1  [0.3 - 3]  balık takılıyken sarma hızı
-bos_sarma_hizi = 0.8                # normal 1  [0.3 - 3]  boş kancanın yukarı toplanma hızı
+balikli_toplama_hizi = 0.92         # normal 0.92  [0.3 - 3]  balık takılıyken sarma hızı
+bos_toplama_hizi = 0.8              # normal 0.8  [0.3 - 3]  boş kancanın yukarı toplanma hızı
 kanca_inis_hizi = 1                 # normal 1  [0.3 - 3]  kancanın suya iniş hızı
 cek_suresi = 1                      # normal 1  [0.5 - 3]  balık takılınca ÇEK'e basmak için tanınan süre
 misina_gerilme_hizi = 1             # normal 1  [0.2 - 3]  küçülürse misina daha zor kopar, oyun kolaylaşır
 balik_dinlenme_suresi = 1           # normal 1  [0.3 - 3]  balığın iki çekişi arasındaki sakin süre
+
+# ---- GELİŞTİRMELERİN ETKİSİ (fiyatları MARKET FİYATLARI bölümünde) ----
+makara_son_hiz = 2.5                # normal 2.5  [1.1 - 5]  makaranın son kademesinde sarma kaç kat hızlı; ara kademeler eşit adımlarla buna çıkar
+donanim_kolayligi = 0.2             # normal 0.2  [0 - 0.5]  misina ve makara geliştikçe balıkla mücadele ne kadar kolaylaşır
+kanca_nadir = 0.1                   # normal 0.1  [0 - 0.5]  kanca kademesi başına nadir balık şansı (0.1 = +%10)
+kanca_buyuk = 0.05                  # normal 0.05  [0 - 0.5]  kanca kademesi başına büyük balık şansı
+kanca_kolayligi = 0.035             # normal 0.035  [0 - 0.2]  kanca kademesi başına mücadele kolaylığı
+batarya_atis = 5                    # normal 5  [5 - 8]  geliştirilmemiş bataryanın atış sayısı
+batarya_kademe_atis = 1             # normal 1  [1 - 2]  batarya kademesi başına eklenen atış
+misina_metre_1 = 30                 # normal 30  [27 - 80]  misinanın o kademede indiği derinlik (geliştirilmemiş 27 m)
+misina_metre_2 = 35                 # normal 35  [27 - 80]
+misina_metre_3 = 40                 # normal 40  [27 - 80]
+misina_metre_4 = 45                 # normal 45  [27 - 80]
+misina_metre_5 = 50                 # normal 50  [27 - 80]  Kayalık Koy'un dibi 50 m
+misina_metre_6 = 56                 # normal 56  [27 - 80]
+misina_metre_7 = 62                 # normal 62  [27 - 80]  Mercan Resifi'nin dibi 60 m
+misina_metre_8 = 67                 # normal 67  [27 - 80]
+misina_metre_9 = 72                 # normal 72  [27 - 80]
+misina_metre_10 = 80                # normal 80  [27 - 80]  Açık Deniz'in dibi 80 m
+kargo_liman = 4                     # normal 4  [4 - 8]  dronun geliştirilmemiş kargosu (kare)
+kargo_kayalik = 6                   # normal 6  [6 - 10]
+kargo_acik_deniz = 9                # normal 9  [9 - 13]
+kargo_mercan = 12                   # normal 12  [12 - 16]
+kargo_kademe_kare = 1               # normal 1  [1 - 2]  kargo kademesi başına eklenen kare
+ustalik_satis = 0.05                # normal 0.05  [0 - 0.5]  Pazarlık Ustası: kademe başına satış fiyatı (0.05 = +%5)
+ustalik_xp = 0.05                   # normal 0.05  [0 - 0.5]  Deneyimli Kaptan: kademe başına balık XP'si
+ustalik_nadir = 1                   # normal 1  [0 - 3]  Nadir Balık Avcısı: şansın yaklaşacağı en büyük artış (1 = +%100)
 
 # ---- BALIK SAYISI (1 = normal, 1.5 = yarı fazlası) ----
 balik_sayisi = 1                    # normal 1  [0.3 - 2]  bütün bölgelerde denizdeki balık sayısı
@@ -25,14 +52,29 @@ balik_sayisi_acik_deniz = 1         # normal 1  [0.3 - 2]  yalnız Açık Deniz
 balik_sayisi_mercan = 1             # normal 1  [0.3 - 2]  yalnız Mercan Resifi
 buyuk_balik_sansi = 1               # normal 1  [0.1 - 5]  büyük balıkların çıkma sıklığı
 nadir_balik_sansi = 1               # normal 1  [0.1 - 5]  nadir balıkların çıkma sıklığı
-efsane_kac_atista_bir = 150         # normal 150  [10 - 5000]  efsane balık ortalama kaç atışta bir belirir
-efsane_garanti_atis = 300           # normal 300  [10 - 10000]  bu kadar atışta çıkmadıysa kesin çıkar
+efsane_atista_bir = 100             # normal 100  [10 - 5000]  efsane balık ortalama kaç atışta bir belirir
+efsane_garanti = 200                # normal 200  [10 - 10000]  bu kadar atışta çıkmadıysa kesin çıkar
 
-# ---- YEMLİK BALIK (kancaya küçük balık takılınca) ----
-yemlik_gelme_sansi = 0.7            # normal 0.7  [0 - 1]  her denemede yeme balık gelme şansı (0.7 = %70)
-yemlik_deneme_arasi = 3             # normal 3  [0.5 - 60]  balık gelmediyse kaç saniye sonra yeniden denenir
-yemlik_buyuk_payi = 0.65            # normal 0.65  [0 - 1]  gelen balığın büyük olma payı; büyük ve nadirden kalan pay orta balıktır
-yemlik_nadir_payi = 0.08            # normal 0.08  [0 - 1]  gelen balığın nadir olma payı
+# ---- YEM KADEMELERİ (kancaya değen balığın ısırma şansı, 1 = hep; yem kendinden büyük balığa yarar) ----
+solucan_orta_sansi = 0.5            # normal 0.5  [0 - 1]  bedava solucana orta balık (küçükler hep ısırır)
+solucan_buyuk_sansi = 0.03          # normal 0.03  [0 - 1]  solucana büyük balık
+solucan_nadir_sansi = 0.01          # normal 0.01  [0 - 1]  solucana nadir balık
+solucan_efsane_sansi = 0            # normal 0  [0 - 1]  solucana efsane balık; 0 = hiç bakmaz
+kucuk_yem_orta_sansi = 1            # normal 1  [0 - 1]  kancada küçük balık varken orta balık
+kucuk_yem_buyuk_sansi = 0.25        # normal 0.25  [0 - 1]
+kucuk_yem_nadir_sansi = 0.05        # normal 0.05  [0 - 1]
+kucuk_yem_efsane_sansi = 0          # normal 0  [0 - 1]
+orta_yem_buyuk_sansi = 1            # normal 1  [0 - 1]  kancada orta balık varken büyük balık
+orta_yem_nadir_sansi = 0.25         # normal 0.25  [0 - 1]
+orta_yem_efsane_sansi = 0           # normal 0  [0 - 1]
+buyuk_yem_nadir_sansi = 1           # normal 1  [0 - 1]  kancada büyük balık varken nadir balık
+buyuk_yem_efsane_sansi = 1          # normal 1  [0 - 1]
+yemlik_deneme_arasi = 3             # normal 3  [0.5 - 60]  kancada balık varken kaç saniyede bir yeni balık yönelebilir
+kucuk_yem_gelme_sansi = 0.7         # normal 0.7  [0 - 1]  küçük balık yemine her denemede balık yönelme şansı
+orta_yem_gelme_sansi = 0.6          # normal 0.6  [0 - 1]  orta balık yemine
+buyuk_yem_gelme_sansi = 0.05        # normal 0.05  [0 - 1]  büyük balık yemine (yalnız nadir balık yönelir)
+kucuk_yem_buyuk_payi = 0.12         # normal 0.12  [0 - 1]  küçük yeme yönelenin orta yerine büyük olma payı
+orta_yem_nadir_payi = 0.05          # normal 0.05  [0 - 1]  orta yeme yönelenin büyük yerine nadir olma payı
 
 # ---- YENİ OYUNCUYA KOLAYLIK (yalnız Liman, ilk 6 seviye) ----
 kolay_balik_seviye_1 = 1.7          # normal 1.7  [1 - 3]  balık sayısı kaç katı
@@ -63,30 +105,15 @@ kopek_araligi_mercan = 0.7          # normal 0.7  [0.2 - 10]
 kopek_hizi = 1                      # normal 1  [0.3 - 3]  yüzme hızı, 1 = normal
 kopek_uyari_saniye = 1.5            # normal 1.5  [0.5 - 5]  ünlem işareti kaç saniye önce çıkar
 
-# ---- BALIK FİYATLARI (coin; bölge kazancı ve balığın boyu bunun üstüne biner) ----
+# ---- BALIK FİYATLARI (coin; nadirlik ve kilo belirler, bölge kazancı üstüne biner) ----
 balik_coin = 1                      # normal 1  [0.1 - 10]  bütün balıkların fiyatı, 1 = normal
-fiyat_sardalya = 10                 # normal 10  [1 - 100000]  küçük, ilk üç bölge
-fiyat_levrek = 25                   # normal 25  [1 - 100000]  orta, ilk üç bölge
-fiyat_grida = 100                   # normal 100  [1 - 100000]  büyük, ilk üç bölge
-fiyat_akya = 300                    # normal 300  [1 - 100000]  nadir, ilk üç bölge
-fiyat_istavrit = 15                 # normal 15  [1 - 100000]  küçük, Liman
-fiyat_zargana = 20                  # normal 20  [1 - 100000]  küçük, Liman
-fiyat_kefal = 60                    # normal 60  [1 - 100000]  orta, Liman
-fiyat_dil_baligi = 70               # normal 70  [1 - 100000]  orta, Liman
-fiyat_barbun = 25                   # normal 25  [1 - 100000]  küçük, Kayalık Koy
-fiyat_karagoz = 80                  # normal 80  [1 - 100000]  orta, Kayalık Koy
-fiyat_kirlangic = 90                # normal 90  [1 - 100000]  orta, Kayalık Koy
-fiyat_tranca = 170                  # normal 170  [1 - 100000]  büyük, Kayalık Koy
-fiyat_orfoz = 1000                  # normal 1000  [1 - 100000]  EFSANE, Kayalık Koy
-fiyat_ucan_balik = 30               # normal 30  [1 - 100000]  küçük, Açık Deniz
-fiyat_lambuga = 110                 # normal 110  [1 - 100000]  orta, Açık Deniz
-fiyat_barakuda = 180                # normal 180  [1 - 100000]  büyük, Açık Deniz
-fiyat_orkinos = 200                 # normal 200  [1 - 100000]  büyük, Açık Deniz
-fiyat_kilic = 2000                  # normal 2000  [1 - 100000]  EFSANE, Açık Deniz
-fiyat_palyaco = 35                  # normal 35  [1 - 100000]  küçük, Mercan Resifi
-fiyat_cerrah = 120                  # normal 120  [1 - 100000]  orta, Mercan Resifi
-fiyat_papagan = 230                 # normal 230  [1 - 100000]  büyük, Mercan Resifi
-fiyat_aslan = 600                   # normal 600  [1 - 100000]  nadir, Mercan Resifi
+taban_fiyat_kucuk = 14              # normal 14  [1 - 100000]  nadirliğe göre taban fiyat; kilo ve bölge üstüne eklenir
+taban_fiyat_orta = 45               # normal 45  [1 - 100000]
+taban_fiyat_buyuk = 80              # normal 80  [1 - 100000]
+taban_fiyat_nadir = 200             # normal 200  [1 - 100000]
+taban_fiyat_efsane = 900            # normal 900  [1 - 100000]  Orfoz ve Kılıç Balığı
+fiyat_uzak_bolge = 0.3              # normal 0.3  [0 - 3]  yalnız uzak bölgede yaşayan balık bölge başına bu kadar pahalı (0.3 = +%30); efsaneler hariç
+fiyat_kilo = 0.3                    # normal 0.3  [0 - 3]  kilonun gücü: 1 kg +%30, 4 kg +%60, 100 kg +%300; 0 = kilo önemsiz
 
 # ---- DİĞER KAZANÇLAR ----
 kazanc_liman = 1                    # normal 1  [0.5 - 10]  bölgenin coin, puan ve XP kazancı kaç katı
@@ -151,3 +178,34 @@ yedek_dolum = 2                     # normal 2  [0.1 - 30]  şarjdaki yedek kaç
 sandik_ilk = 2                      # normal 2  [0.1 - 60]  ilk hazine sandığı
 sandik_en_az = 5                    # normal 5  [0.5 - 120]  sonraki sandıklar en az
 sandik_en_cok = 8                   # normal 8  [0.5 - 120]  sonraki sandıklar en çok
+
+# ---- YALNIZ KOD 33 (bu satırları yeni sürümler okumaz; herkes güncelleyince silinebilir) ----
+balikla_sarma_hizi = 0.85           # normal 1  [0.3 - 3]  balık takılıyken sarma hızı
+bos_sarma_hizi = 0.65               # normal 1  [0.3 - 3]  boş kancanın yukarı toplanma hızı
+efsane_kac_atista_bir = 150         # normal 150  [10 - 5000]  efsane balık ortalama kaç atışta bir belirir
+efsane_garanti_atis = 300           # normal 300  [10 - 10000]  bu kadar atışta çıkmadıysa kesin çıkar
+yemlik_gelme_sansi = 0.7            # normal 0.7  [0 - 1]  her denemede yeme balık gelme şansı (0.7 = %70)
+yemlik_buyuk_payi = 0.65            # normal 0.65  [0 - 1]  gelen balığın büyük olma payı; büyük ve nadirden kalan pay orta balıktır
+yemlik_nadir_payi = 0.08            # normal 0.08  [0 - 1]  gelen balığın nadir olma payı
+fiyat_sardalya = 10                 # normal 10  [1 - 100000]  küçük, ilk üç bölge
+fiyat_levrek = 25                   # normal 25  [1 - 100000]  orta, ilk üç bölge
+fiyat_grida = 100                   # normal 100  [1 - 100000]  büyük, ilk üç bölge
+fiyat_akya = 300                    # normal 300  [1 - 100000]  nadir, ilk üç bölge
+fiyat_istavrit = 15                 # normal 15  [1 - 100000]  küçük, Liman
+fiyat_zargana = 20                  # normal 20  [1 - 100000]  küçük, Liman
+fiyat_kefal = 60                    # normal 60  [1 - 100000]  orta, Liman
+fiyat_dil_baligi = 70               # normal 70  [1 - 100000]  orta, Liman
+fiyat_barbun = 25                   # normal 25  [1 - 100000]  küçük, Kayalık Koy
+fiyat_karagoz = 80                  # normal 80  [1 - 100000]  orta, Kayalık Koy
+fiyat_kirlangic = 90                # normal 90  [1 - 100000]  orta, Kayalık Koy
+fiyat_tranca = 170                  # normal 170  [1 - 100000]  büyük, Kayalık Koy
+fiyat_orfoz = 1000                  # normal 1000  [1 - 100000]  EFSANE, Kayalık Koy
+fiyat_ucan_balik = 30               # normal 30  [1 - 100000]  küçük, Açık Deniz
+fiyat_lambuga = 110                 # normal 110  [1 - 100000]  orta, Açık Deniz
+fiyat_barakuda = 180                # normal 180  [1 - 100000]  büyük, Açık Deniz
+fiyat_orkinos = 200                 # normal 200  [1 - 100000]  büyük, Açık Deniz
+fiyat_kilic = 2000                  # normal 2000  [1 - 100000]  EFSANE, Açık Deniz
+fiyat_palyaco = 35                  # normal 35  [1 - 100000]  küçük, Mercan Resifi
+fiyat_cerrah = 120                  # normal 120  [1 - 100000]  orta, Mercan Resifi
+fiyat_papagan = 230                 # normal 230  [1 - 100000]  büyük, Mercan Resifi
+fiyat_aslan = 600                   # normal 600  [1 - 100000]  nadir, Mercan Resifi
